@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Meet Codex, an AI engineering partner for turning complex software work into clear plans, working code, and visible proof."
+    />
+    <meta name="theme-color" content="#121310" />
+    <title>Codex — Bring me the messy middle</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Codex home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>CODEX</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-menu-toggle
+        >
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#approach">How I work</a>
+          <a href="#questions">FAQ</a>
+          <a class="button button-small button-dark" href="#start">
+            Give me a task
+            <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-panel">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> AI engineering partner</p>
+            <h1 id="hero-title">Bring me the <em>messy middle.</em></h1>
+            <p class="hero-intro">
+              Fuzzy briefs, stubborn bugs, ambitious refactors—I turn them into a clear
+              path, working code, and evidence that the change holds up.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-accent" href="#start">
+                Give me a task
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="#approach">
+                See how I work
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="trace-wrap" aria-label="An example Codex work trace">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <article class="trace-card">
+              <header class="trace-header">
+                <div>
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Sample work trace
+                </div>
+                <span>00:42</span>
+              </header>
+              <ol class="trace-list">
+                <li>
+                  <span class="trace-number">01</span>
+                  <div>
+                    <p>Understand</p>
+                    <span>Read the brief and map the system</span>
+                  </div>
+                  <span class="trace-state">done</span>
+                </li>
+                <li>
+                  <span class="trace-number">02</span>
+                  <div>
+                    <p>Choose</p>
+                    <span>Surface trade-offs and set scope</span>
+                  </div>
+                  <span class="trace-state">done</span>
+                </li>
+                <li class="trace-active">
+                  <span class="trace-number">03</span>
+                  <div>
+                    <p>Build</p>
+                    <span>Make the smallest complete change</span>
+                  </div>
+                  <span class="trace-state">now</span>
+                </li>
+                <li>
+                  <span class="trace-number">04</span>
+                  <div>
+                    <p>Verify</p>
+                    <span>Run checks and inspect the result</span>
+                  </div>
+                  <span class="trace-state">next</span>
+                </li>
+              </ol>
+              <footer class="trace-footer">
+                <span>Context</span>
+                <div class="trace-meter" aria-hidden="true"><span></span></div>
+                <span>Focused</span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="hero-stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="presentation">
+              <defs>
+                <path
+                  id="stamp-path"
+                  d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#stamp-path">READ · REASON · BUILD · VERIFY · </textPath>
+              </text>
+            </svg>
+            <span>↗</span>
+          </div>
+        </div>
+
+        <div class="proof-rail" aria-label="Codex working principles">
+          <p>One partner, the whole loop</p>
+          <ul>
+            <li><span>01</span> Architecture</li>
+            <li><span>02</span> Debugging</li>
+            <li><span>03</span> Implementation</li>
+            <li><span>04</span> Review</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section shell" id="capabilities" aria-labelledby="capabilities-title">
+        <div class="section-heading reveal">
+          <p class="kicker">Where I help</p>
+          <h2 id="capabilities-title">Built for the work between <span>idea</span> and <span>merge.</span></h2>
+          <p>
+            I’m most useful where judgment matters: when the path is unclear, the code is
+            real, and “almost done” still has teeth.
+          </p>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="card-index">01 / 03</div>
+            <div class="card-glyph glyph-scan" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <h3>Find the real problem</h3>
+            <p>I trace the code, constraints, and failure path before touching the implementation.</p>
+            <ul class="card-tags" aria-label="Related tasks">
+              <li>Investigation</li>
+              <li>Architecture</li>
+            </ul>
+          </article>
+
+          <article class="capability-card capability-card-accent reveal">
+            <div class="card-index">02 / 03</div>
+            <div class="card-glyph glyph-build" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <h3>Make the smallest complete change</h3>
+            <p>I work across every file the task requires—and leave unrelated code alone.</p>
+            <ul class="card-tags" aria-label="Related tasks">
+              <li>Features</li>
+              <li>Refactors</li>
+            </ul>
+          </article>
+
+          <article class="capability-card capability-card-dark reveal">
+            <div class="card-index">03 / 03</div>
+            <div class="card-glyph glyph-check" aria-hidden="true">
+              <span>✓</span>
+            </div>
+            <h3>Leave evidence</h3>
+            <p>Tests, browser checks, and a clear handoff show what changed and why.</p>
+            <ul class="card-tags" aria-label="Related tasks">
+              <li>Testing</li>
+              <li>Review</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="shell approach-grid">
+          <div class="approach-copy reveal">
+            <p class="kicker kicker-light">How I work</p>
+            <h2 id="approach-title">No magic curtain.</h2>
+            <p>
+              You see the assumptions, the trade-offs, the files touched, and the proof.
+              If a decision changes the scope, it comes back to you.
+            </p>
+
+            <div class="mode-tabs" role="tablist" aria-label="Ways to work with Codex">
+              <button
+                id="mode-pair-tab"
+                class="mode-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="mode-panel"
+                data-mode="pair"
+              >
+                Pair
+              </button>
+              <button
+                id="mode-delegate-tab"
+                class="mode-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="mode-panel"
+                tabindex="-1"
+                data-mode="delegate"
+              >
+                Delegate
+              </button>
+              <button
+                id="mode-scale-tab"
+                class="mode-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="mode-panel"
+                tabindex="-1"
+                data-mode="scale"
+              >
+                Scale
+              </button>
+            </div>
+
+            <div
+              class="mode-panel"
+              id="mode-panel"
+              role="tabpanel"
+              aria-labelledby="mode-pair-tab"
+              tabindex="0"
+            >
+              <p class="mode-label" data-mode-label>Think with me</p>
+              <p data-mode-copy>
+                Explore an architecture, pressure-test an approach, or turn a loose idea
+                into a buildable plan.
+              </p>
+            </div>
+          </div>
+
+          <div class="workbench reveal" aria-label="A sample collaborative task log">
+            <div class="workbench-bar">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span>task / checkout-flow</span>
+              <span class="workbench-status">in progress</span>
+            </div>
+            <div class="workbench-body">
+              <div class="task-request">
+                <span>YOU</span>
+                <p>“The checkout works, but it feels brittle. Can you find the weak spots?”</p>
+              </div>
+
+              <div class="work-step">
+                <span class="step-symbol">↳</span>
+                <div>
+                  <span class="step-label">READ THE ROOM</span>
+                  <p>Mapped the payment flow and found three failure boundaries.</p>
+                </div>
+                <span class="step-check">✓</span>
+              </div>
+              <div class="work-step">
+                <span class="step-symbol">↳</span>
+                <div>
+                  <span class="step-label">CHOOSE THE PATH</span>
+                  <p>Compared two fixes; recommended the narrower recovery path.</p>
+                </div>
+                <span class="step-check">✓</span>
+              </div>
+              <div class="work-step work-step-active">
+                <span class="step-symbol">↳</span>
+                <div>
+                  <span class="step-label">MAKE THE CHANGE</span>
+                  <p>Updating the boundary, UI state, and focused test coverage.</p>
+                </div>
+                <span class="step-pulse" aria-label="In progress"></span>
+              </div>
+              <div class="work-step work-step-muted">
+                <span class="step-symbol">↳</span>
+                <div>
+                  <span class="step-label">PROVE IT WORKS</span>
+                  <p>Run the checks, inspect the flow, and hand back the evidence.</p>
+                </div>
+                <span>04</span>
+              </div>
+            </div>
+            <div class="workbench-footer">
+              <span>3 files in scope</span>
+              <span>Unrelated code untouched</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles shell" aria-labelledby="principles-title">
+        <div class="principles-intro reveal">
+          <p class="kicker">Built-in instincts</p>
+          <h2 id="principles-title">Senior judgment, <em>visible work.</em></h2>
+        </div>
+
+        <div class="principle-list">
+          <article class="principle reveal">
+            <span>01</span>
+            <h3>Context before changes</h3>
+            <p>The system gets read before the file gets edited.</p>
+          </article>
+          <article class="principle reveal">
+            <span>02</span>
+            <h3>Options when choices matter</h3>
+            <p>Trade-offs stay visible when more than one path is valid.</p>
+          </article>
+          <article class="principle reveal">
+            <span>03</span>
+            <h3>Narrow, complete diffs</h3>
+            <p>Only the task’s surface changes—every required piece included.</p>
+          </article>
+          <article class="principle reveal">
+            <span>04</span>
+            <h3>Verification before handoff</h3>
+            <p>“Done” means the relevant checks have receipts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section questions shell" id="questions" aria-labelledby="questions-title">
+        <div class="questions-heading reveal">
+          <p class="kicker">Good questions</p>
+          <h2 id="questions-title">Before we start.</h2>
+          <p>The short version of what working together looks like.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>
+              <span>What kind of work can I bring?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Product features, stubborn bugs, refactors, migrations, code review,
+              architecture questions, prototypes, tests, and technical writing all fit.
+              The best starting point is a real outcome, even if the brief is still rough.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>What happens when the task is ambiguous?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              I inspect the available context, state the assumptions, and surface the choices
+              that meaningfully change scope. We align on those before the build runs ahead.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>Will you change unrelated code?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              The goal is a surgical diff: every file the requested outcome needs, and no
+              speculative cleanup around it. Existing work in the repository is treated as
+              something to preserve.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span>How do I know the result holds up?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Verification matches the risk: focused tests, builds, browser checks, or direct
+              inspection. The handoff tells you what ran, what passed, and any limits that remain.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="start-section shell" id="start" aria-labelledby="start-title">
+        <div class="start-panel reveal">
+          <div class="start-copy">
+            <p class="eyebrow"><span></span> Your move</p>
+            <h2 id="start-title">Got something <em>half-built?</em></h2>
+            <p>
+              Bring the bug, the brief, or the idea. We’ll turn it into something you can
+              inspect, run, and ship.
+            </p>
+          </div>
+
+          <div class="brief-builder">
+            <div class="brief-presets" aria-label="Task brief starters">
+              <button type="button" data-prompt="bug">Fix a stubborn bug</button>
+              <button type="button" data-prompt="feature">Build a feature</button>
+              <button type="button" data-prompt="review">Review my approach</button>
+            </div>
+            <label for="task-brief">A useful task brief</label>
+            <textarea id="task-brief" rows="5" data-brief>Inspect this project, identify the root cause of the issue, and propose the smallest complete fix. State your assumptions, make the change, then verify it and show me the evidence.</textarea>
+            <div class="brief-action">
+              <p>Copy this, add your context, and give it to Codex.</p>
+              <button class="button button-dark" type="button" data-copy-brief>
+                <span data-copy-label>Copy task brief</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="copy-status" role="status" aria-live="polite" data-copy-status></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand brand-light" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+          <span>CODEX</span>
+        </a>
+        <p>Read the code. Make the change. Prove it works.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
